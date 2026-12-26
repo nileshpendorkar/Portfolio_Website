@@ -1,0 +1,88 @@
+{% extends "services_base.html" %} 
+
+{% block tushar %} 
+{% load static %} 
+{% endblock tushar %} 
+
+{% block service_title %} 
+API_service 
+{% endblock service_title %} 
+
+{% block five %}
+<link rel="stylesheet" href="{% static 'css/info_frontend.css' %}" />
+{% endblock five %} 
+
+{% block service_content %}
+<header>
+  <h1>API Development</h1>
+  <nav>
+    <ul>
+      <li><a href="#introduction">Introduction</a></li>
+      <li><a href="#skills">Key Skills</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#resources">Resources</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section id="introduction">
+    <h2>Introduction</h2>
+    <p>
+      API development involves creating interfaces that allow different software
+      applications to communicate with each other. APIs are essential for
+      building interconnected systems, enabling data sharing, and enhancing
+      functionality.
+    </p>
+  </section>
+  <section id="skills">
+    <h2>Key Skills</h2>
+    <ul>
+      <li>Understanding of HTTP Methods (GET, POST, PUT, DELETE)</li>
+      <li>RESTful Design Principles</li>
+      <li>Authentication and Authorization (OAuth, JWT)</li>
+      <li>Data Serialization (JSON, XML)</li>
+      <li>Version Control/Git</li>
+    </ul>
+  </section>
+  <section id="tools">
+    <h2>Tools</h2>
+    <ul>
+      <li>Postman</li>
+      <li>Swagger/OpenAPI</li>
+      <li>Django REST Framework</li>
+      <li>Express.js</li>
+      <li>Spring Boot</li>
+    </ul>
+  </section>
+  <section id="resources">
+    <h2>Resources</h2>
+    <p>
+      Here are some excellent resources to help you get started with API
+      development:
+    </p>
+    <ul>
+      <li>
+        <a href="https://swagger.io/docs/" target="_blank"
+          >Swagger Documentation</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://www.postman.com/api-platform/api-development/"
+          target="_blank"
+          >Postman API Development</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://www.django-rest-framework.org/tutorial/quickstart/"
+          target="_blank"
+          >Django REST Framework Quickstart</a
+        >
+      </li>
+    </ul>
+  </section>
+</main>
+<footer><p>&copy; 2024 Nilesh. All rights reserved.</p></footer>
+
+{% endblock service_content %}
